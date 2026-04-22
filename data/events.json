@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "title": "Live Music Festival",
+      "summary": "Local and international bands under the stars.",
+      "description": "Join local and international bands for a day of great tunes under the stars.",
+      "category": "Music",
+      "date": "2026-06-23",
+      "dateLabel": "June 23, 2026",
+      "timeLabel": "5:00 PM - 11:30 PM",
+      "location": "Downtown Park",
+      "city": "Springfield",
+      "image": "assets/images/event-music.jpg",
+      "imageHero": "assets/images/event-music.jpg",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Summer City Marathon",
+      "summary": "Race for fun, health, and prizes.",
+      "description": "Lace your shoes and race for fun, health, and prizes. All levels welcome.",
+      "category": "Sport",
+      "date": "2026-07-12",
+      "dateLabel": "July 12, 2026",
+      "timeLabel": "7:00 AM - 12:00 PM",
+      "location": "City Center",
+      "city": "Springfield",
+      "image": "assets/images/event-marathon.jpg",
+      "imageHero": "assets/images/event-marathon.jpg",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Outdoor Film Night",
+      "summary": "Classic films under the open sky.",
+      "description": "Bring your friends for a cozy night of classic films under the open sky.",
+      "category": "Film",
+      "date": "2026-07-28",
+      "dateLabel": "July 28, 2026",
+      "timeLabel": "8:30 PM - 11:00 PM",
+      "location": "Riverside Lawn",
+      "city": "Springfield",
+      "image": "assets/images/event-film.jpg",
+      "imageHero": "assets/images/event-film.jpg",
+      "featured": true
+    },
+    {
+      "id": 4,
+      "title": "Global Food Fair",
+      "summary": "Dishes from around the world.",
+      "description": "Taste incredible dishes from around the world, meet chefs, and learn new recipes.",
+      "category": "Food",
+      "date": "2026-08-04",
+      "dateLabel": "August 4, 2026",
+      "timeLabel": "11:00 AM - 9:00 PM",
+      "location": "Market Square",
+      "city": "Springfield",
+      "image": "assets/images/event-food.jpg",
+      "imageHero": "assets/images/event-food.jpg",
+      "featured": false
+    }
+  ]
+}

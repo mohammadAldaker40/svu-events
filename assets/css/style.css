@@ -1,0 +1,216 @@
+/* EventHub — primary / secondary / neutral + Tajawal (body) + Cairo (headings) */
+:root {
+  --eh-primary: #0d5c63;
+  --eh-primary-rgb: 13, 92, 99;
+  --eh-secondary: #c84b31;
+  --eh-secondary-rgb: 200, 75, 49;
+  --eh-neutral-bg: #e8eef0;
+  --eh-surface: #ffffff;
+  --eh-footer: #0a3d42;
+  --bs-primary: var(--eh-primary);
+  --bs-primary-rgb: var(--eh-primary-rgb);
+  --bs-secondary: var(--eh-secondary);
+  --bs-secondary-rgb: var(--eh-secondary-rgb);
+}
+
+body {
+  font-family: "Tajawal", system-ui, sans-serif;
+  background-color: var(--eh-neutral-bg);
+}
+
+h1, h2, h3, h4, h5, h6,
+.navbar-brand,
+.display-1, .display-2, .display-3, .display-4, .display-5, .display-6 {
+  font-family: "Cairo", system-ui, sans-serif;
+}
+
+.navbar-eyebrow {
+  background: linear-gradient(90deg, rgba(var(--eh-primary-rgb), 0.15), transparent);
+  border-bottom: 1px solid rgba(var(--eh-primary-rgb), 0.12);
+}
+
+.navbar-main {
+  background-color: var(--eh-footer) !important;
+}
+
+.logo {
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.section-surface {
+  background: var(--eh-surface);
+}
+
+.featured-carousel .carousel-item {
+  min-height: 280px;
+}
+
+@media (min-width: 768px) {
+  .featured-carousel .carousel-item {
+    min-height: 360px;
+  }
+}
+
+.featured-carousel .carousel-caption {
+  background: rgba(10, 61, 66, 0.72);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  left: 8%;
+  right: 8%;
+  bottom: 1.5rem;
+}
+
+.featured-carousel .carousel-img {
+  object-fit: cover;
+  height: 100%;
+  min-height: 280px;
+}
+
+@media (min-width: 768px) {
+  .featured-carousel .carousel-img {
+    min-height: 360px;
+  }
+}
+
+.category-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid rgba(var(--eh-primary-rgb), 0.12);
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.event-card-img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-category-badge {
+  font-size: 0.85em;
+}
+
+.filter-badge.active {
+  background-color: var(--eh-primary) !important;
+  border-color: var(--eh-primary) !important;
+  color: #fff !important;
+}
+
+.site-footer {
+  background-color: var(--eh-footer);
+  color: #e2eef0;
+}
+
+.site-footer a {
+  color: #b8d4d8;
+}
+
+.site-footer a:hover {
+  color: #fff;
+}
+
+.footer-social a {
+  color: #fff;
+  margin: 0 10px;
+  font-size: 1.25rem;
+  transition: color 0.2s;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  color: var(--eh-secondary);
+}
+
+.footer-copy {
+  font-size: 0.95rem;
+  color: #9bb8bc;
+}
+
+.contact-section-card {
+  background: var(--eh-surface);
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
+}
+
+.contact-alt-info i {
+  margin-right: 8px;
+  color: var(--eh-primary);
+}
+
+.contact-alt-info a.social-icon {
+  margin-right: 12px;
+  color: #555;
+  font-size: 1.35rem;
+  transition: color 0.2s;
+}
+
+.contact-alt-info a.social-icon:hover {
+  color: var(--eh-primary);
+}
+
+.team-thumb {
+  width: 74px;
+  height: 74px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--eh-primary);
+  margin-bottom: 0.4rem;
+}
+
+.member-role {
+  font-size: 0.97rem;
+  color: #555;
+}
+
+.policy-list li {
+  margin-bottom: 0.4rem;
+}
+
+.mission-section {
+  background: var(--eh-surface);
+  border-radius: 0.75rem;
+  padding: 2rem 1.5rem;
+  border: 1px solid rgba(var(--eh-primary-rgb), 0.1);
+}
+
+.event-hero-img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.mini-gallery-img {
+  width: 100%;
+  height: 84px;
+  object-fit: cover;
+  border-radius: 0.4rem;
+  margin-bottom: 8px;
+}
+
+.static-map {
+  width: 100%;
+  max-width: 420px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 1px solid #ddd;
+}
+
+.event-meta i {
+  margin-right: 6px;
+  color: var(--eh-primary);
+}
+
+.event-actions .btn {
+  min-width: 150px;
+}
+
+.related-card-img {
+  height: 90px;
+  object-fit: cover;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
