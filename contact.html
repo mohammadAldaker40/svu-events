@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- 
+      Head Block:
+      - Meta tags, page title, fonts, CSS libraries, and site stylesheet 
+    -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Event Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/css/style.css" rel="stylesheet" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- 
+      Header Block:
+      - Site navigation bar (logo, links, responsive menu)
+    -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark navbar-main py-3">
+        <div class="container">
+          <a
+            class="navbar-brand logo d-flex align-items-center text-white gap-2"
+            href="index.html"
+            style="text-decoration: none"
+          >
+            <img
+              src="/assets/images/logo.png"
+              alt="SVU Events Logo"
+              width="64"
+              height="64"
+              class="rounded"
+            />
+            <span
+              style="
+                font-size: 2rem;
+                font-weight: 700;
+                letter-spacing: 0.02em;
+                line-height: 1;
+              "
+              >SVU-EVENTS</span
+            >
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="events.html">Events</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="contact.html"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- 
+      Main Content Block:
+      - Contains the contact form (left) and contact details/social/office hours (right)
+    -->
+    <main class="flex-grow-1 py-5">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-7">
+            <!-- 
+              Contact Form Section:
+              - Collects name, email & message, includes alert area and privacy button 
+            -->
+            <section
+              class="contact-section-card p-4 p-md-5 h-100"
+              aria-labelledby="contact-heading"
+            >
+              <h1 id="contact-heading" class="h3 fw-bold text-primary mb-2">
+                Contact us
+              </h1>
+              <p class="text-secondary mb-4">
+                Send a message and we will respond as soon as we can.
+              </p>
+              <div id="formAlert"></div>
+              <form id="contactForm" novalidate>
+                <div class="mb-3">
+                  <label for="contactName" class="form-label fw-semibold"
+                    >Name <span class="text-danger">*</span></label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="contactName"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="contactEmail" class="form-label fw-semibold"
+                    >Email <span class="text-danger">*</span></label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="contactEmail"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="contactMessage" class="form-label fw-semibold"
+                    >Message <span class="text-danger">*</span></label
+                  >
+                  <textarea
+                    class="form-control"
+                    rows="5"
+                    id="contactMessage"
+                    required
+                  ></textarea>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="submit" class="btn btn-primary px-4">
+                    Send message
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn-outline-secondary"
+                    data-bs-toggle="modal"
+                    data-bs-target="#privacyModal"
+                  >
+                    How we use your data
+                  </button>
+                </div>
+              </form>
+            </section>
+          </div>
+          <div class="col-12 col-lg-5">
+            <!-- 
+              Contact Details/Sidebar Section:
+              - Alternative contact info, social links, and office hours 
+            -->
+            <section
+              class="contact-section-card p-4 p-md-4 h-100"
+              aria-labelledby="contact-side-heading"
+            >
+              <h2 id="contact-side-heading" class="h5 fw-bold mb-3">
+                Reach us directly
+              </h2>
+              <div class="contact-alt-info">
+                <div class="mb-3">
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  <a href="mailto:info@svuonline.org">info@svuonline.org</a>
+                </div>
+                <div class="mb-3">
+                  <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                 +963 9** **** ***
+                </div>
+                <div class="mb-4">
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                 Damascus Syria
+                </div>
+                <div class="mb-2 fw-semibold small text-uppercase text-muted">
+                  Social
+                </div>
+                <div>
+                  <a
+                    href="https://twitter.com/"
+                    class="social-icon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Twitter"
+                    aria-label="Twitter"
+                    ><i class="fab fa-twitter"></i
+                  ></a>
+                  <a
+                    href="https://facebook.com/"
+                    class="social-icon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Facebook"
+                    aria-label="Facebook"
+                    ><i class="fab fa-facebook-f"></i
+                  ></a>
+                  <a
+                    href="https://instagram.com/"
+                    class="social-icon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Instagram"
+                    aria-label="Instagram"
+                    ><i class="fab fa-instagram"></i
+                  ></a>
+                  <a
+                    href="https://youtube.com/"
+                    class="social-icon"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="YouTube"
+                    aria-label="YouTube"
+                    ><i class="fab fa-youtube"></i
+                  ></a>
+                </div>
+              </div>
+              <hr class="my-4" />
+              <div class="alert alert-light border mb-0 small" role="note">
+                <strong class="text-primary">Office hours:</strong> Mon–Fri,
+                9:00–17:00 (demo text).
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- 
+      Footer Block:
+      - Contact info, social links, copyright 
+    -->
+    <footer class="site-footer text-center py-4 mt-auto">
+      <div class="container">
+        <div class="footer-contact mb-2 small">
+          <div>
+            <i class="fa-solid fa-envelope me-1"></i>
+            <a href="mailto:info@svuonline.org">info@svuonline.org</a>
+          </div>
+          <div><i class="fa-solid fa-phone me-1"></i>+9639*********</div>
+          <div>
+            <i class="fa-solid fa-location-dot me-1"></i>
+            Damascus syria
+          </div>
+        </div>
+        <div class="footer-social mb-2">
+          <a
+            href="https://twitter.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Twitter"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a
+            href="https://facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a
+            href="https://instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a
+            href="https://youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+            ><i class="fab fa-youtube"></i
+          ></a>
+        </div>
+        <div class="footer-copy">© 2026 SVU. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- 
+      Modal Block:
+      - Privacy notice (how the demo treats data)
+    -->
+    <div
+      class="modal fade"
+      id="privacyModal"
+      tabindex="-1"
+      aria-labelledby="privacyModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="privacyModalLabel">
+              Privacy notice
+            </h2>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body small text-secondary">
+            <p>
+              This is a front-end demo. Messages are not sent to a server. In a
+              production site, we would explain how we store your data, who can
+              access it, and your rights under applicable law.
+            </p>
+            <p class="mb-0">
+              You can close this dialog and continue using the contact form.
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-bs-dismiss="modal"
+            >
+              Understood
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 
+      Scripts Block:
+      - Loads Bootstrap JS and custom site JS
+    -->
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

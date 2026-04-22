@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- 
+      Head Block:
+      - Defines meta tags, title, fonts, stylesheets and icons for the page
+    -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Event Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/css/style.css" rel="stylesheet" />
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- 
+      Header Navigation Block:
+      - Site-wide navbar including logo, navigation links, and responsive toggler 
+    -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark navbar-main py-3">
+        <div class="container">
+          <a
+            class="navbar-brand logo d-flex align-items-center text-white gap-2"
+            href="index.html"
+            style="text-decoration: none"
+          >
+            <img
+              src="/assets/images/logo.png"
+              alt="SVU Events Logo"
+              width="64"
+              height="64"
+              class="rounded"
+            />
+            <span
+              style="
+                font-size: 2rem;
+                font-weight: 700;
+                letter-spacing: 0.02em;
+                line-height: 1;
+              "
+              >SVU-EVENTS</span
+            >
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="events.html">Events</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="about.html"
+                  >About</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- 
+      Main Content Block:
+      - Contains mission/vision, team, and policy sections
+    -->
+    <main class="flex-grow-1">
+      <!-- 
+        Mission/Vision Section:
+        - Explains platform purpose, vision, and mission
+      -->
+      <section class="py-5">
+        <div class="container">
+          <div
+            class="mission-section shadow-sm mx-auto mb-5"
+            style="max-width: 900px"
+          >
+            <h1 class="fw-bold mb-3 text-primary">About EventHub</h1>
+            <h2 class="h5 mb-3 text-dark">
+              Purpose, vision &amp; community mission
+            </h2>
+            <p class="lead">
+              We connect communities—helping you discover, experience, and
+              participate in vibrant local events with ease and trust.
+            </p>
+            <ul class="mb-0">
+              <li>
+                <strong>Purpose:</strong> To be your trusted platform for
+                finding updated, authentic activities around you.
+              </li>
+              <li>
+                <strong>Vision:</strong> To empower community engagement and
+                celebration—making event discovery effortless, inclusive, and
+                inspiring.
+              </li>
+              <li>
+                <strong>Mission:</strong> Curate and share high-quality, diverse
+                events—bridging organizers and attendees to foster meaningful
+                connections.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 
+        Team & Partners Section:
+        - Introduces the team members and their roles
+      -->
+      <section class="pb-5 section-surface border-top border-bottom py-5">
+        <div class="container">
+          <h2 class="h4 fw-bold mb-4 text-center">
+            Meet our team &amp; partners
+          </h2>
+          <div class="row justify-content-center g-4">
+            <div class="col-12 col-md-4 text-center">
+              <img
+                src="https://randomuser.me/api/portraits/men/42.jpg"
+                alt="Alex Rivera"
+                class="team-thumb mb-2"
+                width="74"
+                height="74"
+              />
+              <div class="fw-semibold">Alex Rivera</div>
+              <div class="member-role">Founder &amp; product lead</div>
+            </div>
+            <div class="col-12 col-md-4 text-center">
+              <img
+                src="https://randomuser.me/api/portraits/women/85.jpg"
+                alt="Priya Patel"
+                class="team-thumb mb-2"
+                width="74"
+                height="74"
+              />
+              <div class="fw-semibold">Priya Patel</div>
+              <div class="member-role">Community partnerships</div>
+            </div>
+            <div class="col-12 col-md-4 text-center">
+              <img
+                src="https://randomuser.me/api/portraits/men/76.jpg"
+                alt="Chris Wang"
+                class="team-thumb mb-2"
+                width="74"
+                height="74"
+              />
+              <div class="fw-semibold">Chris Wang</div>
+              <div class="member-role">Design &amp; growth</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 
+        Policies Section:
+        - Lists platform rules and submission criteria 
+      -->
+      <section class="py-5">
+        <div class="container" style="max-width: 720px">
+          <h2 class="h5 fw-semibold mb-3">Our policies</h2>
+          <ul class="policy-list list-unstyled">
+            <li>
+              <span class="badge bg-secondary me-2">Quality</span> Only clear,
+              accurate, and visually appealing event listings are published.
+            </li>
+            <li>
+              <span class="badge bg-secondary me-2">Criteria</span> Submissions
+              include verified details—date, location, description, and
+              appropriate imagery.
+            </li>
+            <li>
+              <span class="badge bg-secondary me-2">Community</span> Events must
+              serve a local or regional audience and foster genuine engagement.
+            </li>
+            <li>
+              <span class="badge bg-secondary me-2">No spam</span> Pure
+              advertisements or low-content posts are not published.
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- 
+      Footer Block:
+      - Displays contact info, social media links, copyright 
+    -->
+    <footer class="site-footer text-center py-4 mt-auto">
+      <div class="container">
+        <div class="footer-contact mb-2 small">
+          <div>
+            <i class="fa-solid fa-envelope me-1"></i>
+            <a href="mailto:info@svuonline.org">info@svuonline.org</a>
+          </div>
+          <div><i class="fa-solid fa-phone me-1"></i>+9639*********</div>
+          <div>
+            <i class="fa-solid fa-location-dot me-1"></i>
+            Damascus syria
+          </div>
+        </div>
+        <div class="footer-social mb-2">
+          <a
+            href="https://twitter.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Twitter"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a
+            href="https://facebook.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a
+            href="https://instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a
+            href="https://youtube.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="YouTube"
+            ><i class="fab fa-youtube"></i
+          ></a>
+        </div>
+        <div class="footer-copy">© 2026 SVU. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- 
+      Scripts Block:
+      - Loads Bootstrap JS bundle for interactive components
+    -->
+  </body>
+</html>
